@@ -1,0 +1,1 @@
+C:\Users\Jarquin\AppData\Local\Programs\Python\Python38\Scripts\pyuic5.exe mainwindow.ui -o mainwindow_auto.py

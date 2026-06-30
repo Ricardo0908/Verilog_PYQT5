@@ -1,0 +1,1 @@
+C:\Python\Python37\Scripts\pyuic5.exe mainwindow.ui -o mainwindow_auto.py
